@@ -33,6 +33,8 @@ Use **Office editor** to start a document, spreadsheet, or presentation, or open
 
 ## Portable files
 
+Windows x64 needs the Edge WebView2 runtime and the x64 Visual C++ v14 Redistributable. [WebView2 runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) · [Microsoft Visual C++ runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
+
 Keep the executable with its **runtime**, **engine**, **tessdata**, and **LibreOffice** folders. The native shell starts the document helper on demand. The tools process files locally. In-session job history clears when the app closes.
 
 The bundled LibreOffice includes English and Vietnamese interface/proofing resources. The app can also use an existing LibreOffice installation. To build a smaller distribution on a machine with LibreOffice installed, package into a fresh App folder and omit the optional LibreOffice copy. You can set the `SWISSPDF_SOFFICE` environment variable to the full path of `program/soffice.com` for a custom location.
@@ -56,4 +58,3 @@ npm.cmd run build
 The packaging step fetches and verifies the pinned English OCR model if missing. For source development use `.\scripts\build-rust.ps1 -Dev`. Run the engine integration checks with `.\.venv\Scripts\python.exe -m unittest discover -s engine -p "test_*.py" -v`. Set `SWISSPDF_TESSDATA` to the directory containing `eng.traineddata` for the OCR test and `SWISSPDF_SOFFICE` when using a portable Office engine.
 
 The interface lives in `ui`, the Tauri shell in `src-tauri`, and the document operations in `engine`. See [third-party components](THIRD-PARTY.md) for the engine sources.
-
