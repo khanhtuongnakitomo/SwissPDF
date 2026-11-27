@@ -1,0 +1,10 @@
+{
+  "identifier": "workspace",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "dialog:allow-open"
+  ]
+}

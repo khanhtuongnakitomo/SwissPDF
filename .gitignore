@@ -1,0 +1,10 @@
+.tools/
+.venv/
+node_modules/
+dist/
+App/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/resources/tessdata/*.traineddata
+__pycache__/
+*.pyc
